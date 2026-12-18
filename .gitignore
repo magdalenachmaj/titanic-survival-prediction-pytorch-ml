@@ -1,0 +1,41 @@
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# Model artifacts
+*.pth
+*.pt
+*.pkl
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
